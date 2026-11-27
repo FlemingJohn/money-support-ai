@@ -99,8 +99,8 @@ Needs Python 3.12 and [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync --group voice
 cp .env.example .env
-uv run uvicorn app.main:app --port 8000
-uv run python -m app.voice.VoiceWorker dev
+uv run --env-file .env uvicorn app.main:app --port 8000
+uv run --env-file .env python -m app.voice.VoiceWorker dev
 ```
 
 | Variable | Value |
@@ -119,6 +119,6 @@ Then set `AI_SERVICE_URL=http://localhost:8000` in the backend so it uses this s
 | Command | What it does |
 |---|---|
 | `uv run pytest` | Runs the fast tests |
-| `uv run uvicorn app.main:app --reload --port 8000` | Starts the API and restarts on changes |
-| `uv run python -m app.voice.VoiceWorker dev` | Starts the voice worker against your LiveKit project |
+| `uv run --env-file .env uvicorn app.main:app --reload --port 8000` | Starts the API and restarts on changes |
+| `uv run --env-file .env python -m app.voice.VoiceWorker dev` | Starts the voice worker against your LiveKit project |
 | `lk agent create` / `lk agent deploy` | Builds the `Dockerfile` and deploys the worker to LiveKit Cloud |
