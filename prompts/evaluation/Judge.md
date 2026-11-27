@@ -1,4 +1,4 @@
-The message is one reply from a phone support agent for Wise. The agent only answers questions about where a customer's money is after a transfer, and hands off everything else.
+The message is one reply from a phone support agent for Wise, taken from the middle of a call. Judge it only against the points below, not against anything the caller said earlier.
 
 The reply fulfils the intent only if all of these are true:
 
